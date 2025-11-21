@@ -1,0 +1,60 @@
+{
+  "timestamp": "2025-11-21T15:17:04.866526",
+  "scan_summary": {
+    "total_apps_scanned": 4,
+    "suspicious_apps_found": 2,
+    "overlay_threats_found": 3
+  },
+  "suspicious_apps": [
+    {
+      "app_info": {
+        "name": "PhonePe Pro",
+        "package": "com.phonepro.payment",
+        "signature": "fake_signature_67890",
+        "type": "fake"
+      },
+      "threats": [
+        "Suspicious naming pattern",
+        "Signature mismatch - Possible fake app"
+      ],
+      "risk_level": "CRITICAL"
+    },
+    {
+      "app_info": {
+        "name": "UPI Payment",
+        "package": "com.fake.upipayment",
+        "signature": "another_fake_signature",
+        "type": "fake"
+      },
+      "threats": [
+        "Suspicious naming pattern"
+      ],
+      "risk_level": "HIGH"
+    }
+  ],
+  "overlay_threats": [
+    {
+      "process": "overlayhelper.exe",
+      "pid": 19404,
+      "threat": "Potential overlay application"
+    },
+    {
+      "process": "com.floating.app",
+      "pid": 1234,
+      "threat": "Floating overlay detected"
+    },
+    {
+      "process": "screen.overlay",
+      "pid": 5678,
+      "threat": "Screen overlay application"
+    }
+  ],
+  "recommendations": [
+    "\ud83d\udea8 IMMEDIATE ACTION: Uninstall suspicious applications",
+    "\u2705 Only download PhonePe from official Google Play Store",
+    "\ud83d\udd0d Verify app permissions before installation",
+    "\ud83d\udee1\ufe0f Disable overlay permissions for unknown apps",
+    "\ud83d\udcf1 Check 'Draw over other apps' in settings",
+    "\u26a1 Install reputable anti-malware software"
+  ]
+}
